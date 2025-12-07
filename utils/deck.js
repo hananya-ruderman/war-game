@@ -43,7 +43,5 @@ function shuffle(deck) {
 
 
 
-shuffle(createDeck(ranks, suits))
-console.log(deck)
 
-
+export default {shuffle, createDeck}
