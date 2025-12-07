@@ -3,4 +3,4 @@ function createPlayer(name = "AI") {
     return player
 }
 
-export default createPlayer
+export default {createPlayer}

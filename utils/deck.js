@@ -1,8 +1,4 @@
-const suits = ["H", "S", "C", "D"]
-const ranks = [2, 3, 4, 5, 6, 7, 8, 9, 10, "J", "Q", "K", "A"]
 
-
-let deck = []
 function createDeck(ranks, suits) {
     const values = [...ranks];
     [values[9], values[10], values[11], values[12]] = [11, 12, 13, 14];
