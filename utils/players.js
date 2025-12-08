@@ -1,5 +1,5 @@
 function createPlayer(name = "AI") {
-    player = { name: name, hand: [], wonPile: [] }
+    const player = { name: name, hand:[], wonPile: [] }
     return player
 }
 

@@ -1,5 +1,5 @@
-
 function createDeck(ranks, suits) {
+    const deck = []
     const values = [...ranks];
     [values[9], values[10], values[11], values[12]] = [11, 12, 13, 14];
     ranks.forEach((rank) => {
